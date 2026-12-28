@@ -1,0 +1,10 @@
+package { name = "ezra", version = "1.0.0", license = "OFL-1.1 and MIT", texish = "0.0.4" }
+typeface {
+  license = "fonts/EzraSIL/Licenses.txt"
+  script = "Hebr"
+  ligatures = "none"
+  faces = [
+    { file = "fonts/EzraSIL/SILEOT.ttf", style = "regular" }
+    { file = "fonts/EzraSIL/SILEOTSR.ttf", style = "bold" }
+  ]
+}
