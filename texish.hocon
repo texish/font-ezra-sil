@@ -1,5 +1,6 @@
-package { name = "ezra", version = "1.0.0", license = "OFL-1.1 and MIT", texish = "0.0.4" }
+package { name = "ezra", version = "1.1.0", license = "OFL-1.1 and MIT", texish = "0.0.5" }
 typeface {
+  title = "Ezra SIL"
   license = "fonts/EzraSIL/Licenses.txt"
   script = "Hebr"
   ligatures = "none"
